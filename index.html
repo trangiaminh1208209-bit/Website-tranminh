@@ -1,656 +1,436 @@
 
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Website cá nhân của Trần Gia Minh - học tập, sở thích và CLB Cầu Lông Hòn Gai.">
-<title>Trần Gia Minh | Personal Website</title>
+<!-- CLB CẦU LÔNG HÒN GAI -->
 
-<style>
-:root {
-    --bg: #09090d;
-    --surface: #14131a;
-    --surface2: #1c1922;
-    --red: #a51f3d;
-    --red-light: #d83d5e;
-    --text: #f5f1f2;
-    --muted: #aaa2a8;
-    --border: rgba(190, 48, 78, .25);
-}
+<section id="club" class="club-section">
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+    <div class="club-heading">
+        <span class="club-label">SPORTS · COMMUNITY · PASSION</span>
+        <h2>CLB CẦU LÔNG HÒN GAI</h2>
+        <div class="red-line"></div>
+        <p class="club-subtitle">
+            Không chỉ là nơi chơi thể thao, mà còn là nơi kết nối
+            những con người có chung niềm đam mê.
+        </p>
+    </div>
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.7;
-}
+    <!-- GIỚI THIỆU -->
 
-a {
-    color: inherit;
-    text-decoration: none;
-}
+    <div class="club-about">
+        <div class="club-about-text">
+            <span class="club-number">01 / ABOUT US</span>
+            <h3>Hơn cả một câu lạc bộ</h3>
 
-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    min-height: 70px;
-    padding: 12px 7%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    background: rgba(9, 9, 13, .9);
-    backdrop-filter: blur(15px);
-    border-bottom: 1px solid var(--border);
-}
+            <p>
+                CLB Cầu Lông Hòn Gai là nơi hội tụ những người có chung
+                tình yêu với bộ môn cầu lông. Tại đây, mỗi người đều có
+                cơ hội tham gia tập luyện, giao lưu, chia sẻ kinh nghiệm
+                và cùng nhau nâng cao khả năng thi đấu.
+            </p>
 
-.logo {
-    font-size: 22px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    color: var(--red-light);
-    white-space: nowrap;
-}
+            <p>
+                Điều tạo nên bản sắc của câu lạc bộ không chỉ nằm ở
+                những trận cầu trên sân, mà còn ở tinh thần đoàn kết,
+                sự tôn trọng và những mối quan hệ được xây dựng qua
+                từng buổi tập.
+            </p>
 
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 22px;
-}
+            <p>
+                Dù ở trình độ hay độ tuổi nào, mỗi thành viên đều có
+                thể đóng góp một phần vào sự phát triển chung của
+                tập thể.
+            </p>
+        </div>
 
-nav a {
-    color: #ddd5da;
-    font-size: 13px;
-    transition: .3s;
-}
+        <div class="club-quote">
+            <span>“</span>
+            <h3>ONE TEAM.<br>ONE PASSION.</h3>
+            <p>
+                Chung niềm đam mê – Cùng nhau tiến bộ.
+            </p>
+        </div>
+    </div>
 
-nav a:hover {
-    color: var(--red-light);
-}
+    <!-- ẢNH TẬP THỂ -->
 
-.hero {
-    min-height: 610px;
-    padding: 100px 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background:
-        radial-gradient(ellipse at 50% 40%, rgba(130, 20, 48, .28), transparent 55%),
-        linear-gradient(135deg, #100c12, #09090d 65%);
-}
+    <div class="club-gallery">
+        <div class="club-gallery-heading">
+            <span class="club-number">02 / OUR COMMUNITY</span>
+            <h3>Những gương mặt của tập thể</h3>
+            <p>
+                Mỗi thành viên là một màu sắc riêng,
+                cùng tạo nên một tập thể gắn kết.
+            </p>
+        </div>
 
-.small-title {
-    color: var(--red-light);
-    letter-spacing: 5px;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 20px;
-}
+        <figure class="club-main-photo">
+            <img
+                src="images/clb-hon-gai-poster.jpg.jpeg"
+                alt="Tập thể CLB Cầu Lông Hòn Gai"
+                loading="lazy">
 
-.hero h1 {
-    font-size: clamp(42px, 8vw, 76px);
-    letter-spacing: 4px;
-    line-height: 1.2;
-    margin-bottom: 20px;
-}
+            <figcaption>
+                <span>HON GAI BADMINTON CLUB</span>
+                <p>United by passion. Connected by badminton.</p>
+            </figcaption>
+        </figure>
+    </div>
 
-.hero p {
-    color: var(--muted);
-    margin: 5px 0;
-}
+    <!-- HOẠT ĐỘNG -->
 
-.primary-btn {
-    display: inline-block;
-    margin-top: 30px;
-    padding: 13px 30px;
-    border-radius: 30px;
-    background: var(--red);
-    color: white;
-    font-weight: bold;
-    border: 1px solid var(--red-light);
-    transition: .3s;
-}
+    <div class="club-activities">
+        <div class="club-gallery-heading">
+            <span class="club-number">03 / ACTIVITIES</span>
+            <h3>Hoạt động của câu lạc bộ</h3>
+            <p>
+                Cùng nhau rèn luyện, trải nghiệm và tạo nên
+                những giá trị tích cực.
+            </p>
+        </div>
 
-.primary-btn:hover {
-    background: var(--red-light);
-    transform: translateY(-4px);
-    box-shadow: 0 8px 30px rgba(216, 61, 94, .25);
-}
+        <div class="club-activity-grid">
 
-section {
-    padding: 85px 8%;
-}
+            <article class="club-activity">
+                <div class="activity-index">01</div>
+                <h4>Tập luyện thường xuyên</h4>
+                <p>
+                    Rèn luyện kỹ thuật, phản xạ, thể lực và khả năng
+                    phối hợp thông qua những buổi tập trên sân.
+                </p>
+            </article>
 
-.section-title {
-    text-align: center;
-    font-size: clamp(25px, 4vw, 35px);
-    margin-bottom: 12px;
-}
+            <article class="club-activity">
+                <div class="activity-index">02</div>
+                <h4>Giao lưu và kết nối</h4>
+                <p>
+                    Tạo cơ hội gặp gỡ những người có cùng sở thích,
+                    chia sẻ kinh nghiệm và xây dựng tinh thần đồng đội.
+                </p>
+            </article>
 
-.section-subtitle {
-    text-align: center;
-    color: var(--muted);
-    margin-bottom: 20px;
-}
+            <article class="club-activity">
+                <div class="activity-index">03</div>
+                <h4>Thi đấu và thử thách</h4>
+                <p>
+                    Tích lũy kinh nghiệm, rèn luyện bản lĩnh và
+                    học cách ứng xử trước những tình huống trên sân.
+                </p>
+            </article>
 
-.red-line {
-    width: 65px;
-    height: 3px;
-    background: var(--red-light);
-    margin: 0 auto 45px;
-    border-radius: 10px;
-}
+        </div>
+    </div>
 
-/* GIỚI THIỆU */
+    <!-- GIÁ TRỊ -->
 
-.about {
-    max-width: 950px;
-    margin: auto;
-    padding: 30px;
-    display: flex;
-    align-items: center;
-    gap: 35px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-}
+    <div class="club-values">
+        <div class="club-gallery-heading">
+            <span class="club-number">04 / OUR VALUES</span>
+            <h3>Giá trị làm nên tập thể</h3>
+        </div>
 
-.avatar {
-    width: 210px;
-    height: 240px;
-    object-fit: cover;
-    border-radius: 15px;
-    border: 2px solid var(--red);
-}
+        <div class="club-value-list">
+            <div class="club-value">
+                <span>01</span>
+                <div>
+                    <h4>Đoàn kết</h4>
+                    <p>Luôn hỗ trợ và tôn trọng lẫn nhau.</p>
+                </div>
+            </div>
 
-.about-content h3 {
-    font-size: 27px;
-    margin-bottom: 15px;
-    color: var(--red-light);
-}
+            <div class="club-value">
+                <span>02</span>
+                <div>
+                    <h4>Kỷ luật</h4>
+                    <p>Đề cao tinh thần nghiêm túc trong tập luyện.</p>
+                </div>
+            </div>
 
-.about-content p {
-    margin: 8px 0;
-    color: #d3cbd0;
-}
+            <div class="club-value">
+                <span>03</span>
+                <div>
+                    <h4>Nhiệt huyết</h4>
+                    <p>Giữ vững niềm đam mê với từng trận cầu.</p>
+                </div>
+            </div>
 
-.about-content strong {
-    color: white;
-}
+            <div class="club-value">
+                <span>04</span>
+                <div>
+                    <h4>Phát triển</h4>
+                    <p>Không ngừng học hỏi và hoàn thiện bản thân.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
-/* SỞ THÍCH VÀ MÔN HỌC */
+    <!-- THÔNG ĐIỆP -->
 
-.cards {
-    max-width: 1050px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 25px;
-}
+    <div class="club-ending">
+        <span>HON GAI BADMINTON CLUB</span>
+        <h3>THE GAME BRINGS US TOGETHER.</h3>
+        <p>
+            Một tập thể mạnh không chỉ được tạo nên bởi những
+            cá nhân xuất sắc, mà còn bởi tinh thần cùng nhau tiến bộ.
+        </p>
+    </div>
 
-.card {
-    overflow: hidden;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    transition: .3s;
-}
+</section>
 
-.card:hover {
-    transform: translateY(-7px);
-    border-color: var(--red-light);
-    box-shadow: 0 12px 35px rgba(165, 31, 61, .15);
-}
-
-.card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    display: block;
-}
-
-.card-content {
-    padding: 22px;
-}
-
-.card h3 {
-    color: var(--red-light);
-    margin-bottom: 10px;
-    font-size: 21px;
-}
-
-.card p {
-    color: var(--muted);
-}
-
-/* CÂU LẠC BỘ */
+/* CLUB - DARK LUXURY REDESIGN */
 
 .club-section {
     background:
-        radial-gradient(ellipse at top right, rgba(165, 31, 61, .13), transparent 55%),
-        #0e0d13;
+        radial-gradient(ellipse at 50% 0%, rgba(150, 25, 55, .13), transparent 55%),
+        #0b0a0f;
+    padding: 100px 8%;
 }
 
-.club-intro {
-    max-width: 820px;
-    margin: 0 auto 35px;
+.club-heading {
     text-align: center;
-    color: #d0c8ce;
-}
-
-.club-intro p {
-    margin-bottom: 12px;
-}
-
-.club-highlight {
-    max-width: 1000px;
-    margin: auto;
-    padding: 30px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    display: grid;
-    grid-template-columns: 1.1fr .9fr;
-    gap: 30px;
-    align-items: center;
-}
-
-.club-highlight img {
-    width: 100%;
-    max-height: 430px;
-    object-fit: contain;
-    border-radius: 12px;
-    background: #0a090d;
-}
-
-.club-text h3 {
-    color: var(--red-light);
-    font-size: 25px;
-    margin-bottom: 15px;
-}
-
-.club-text p {
-    color: #d0c8ce;
-    margin-bottom: 13px;
-}
-
-.club-values {
-    margin-top: 18px;
-    display: grid;
-    gap: 12px;
-}
-
-.value-item {
-    padding: 12px 15px;
-    background: var(--surface2);
-    border-left: 3px solid var(--red);
-    border-radius: 5px;
-    color: #eee6eb;
-}
-
-/* VIDEO */
-
-.video-box {
     max-width: 850px;
-    margin: auto;
-    padding: 12px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
+    margin: 0 auto 75px;
 }
 
-video {
+.club-label,
+.club-number {
+    color: #d83d5e;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.club-heading h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    letter-spacing: 2px;
+    margin: 18px 0;
+}
+
+.club-subtitle {
+    color: #b9afb6;
+    font-size: 16px;
+}
+
+.club-about {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 45px;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.club-about-text h3,
+.club-gallery-heading h3 {
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+.club-about-text p {
+    color: #bdb5bb;
+    margin: 15px 0;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.club-quote {
+    padding: 40px 30px;
+    background: linear-gradient(145deg, #25111a, #15121a);
+    border: 1px solid rgba(216, 61, 94, .35);
+    border-radius: 15px;
+}
+
+.club-quote span {
+    font-size: 70px;
+    line-height: .8;
+    color: #d83d5e;
+}
+
+.club-quote h3 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    line-height: 1.4;
+}
+
+.club-quote p {
+    color: #b9afb6;
+    margin-top: 15px;
+}
+
+.club-gallery,
+.club-activities,
+.club-values {
+    max-width: 1100px;
+    margin: 0 auto 100px;
+}
+
+.club-gallery-heading {
+    margin-bottom: 30px;
+}
+
+.club-gallery-heading p {
+    color: #aaa2a8;
+}
+
+.club-main-photo {
     width: 100%;
+    padding: 15px;
+    background: #15131a;
+    border: 1px solid rgba(216, 61, 94, .35);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, .35);
+}
+
+.club-main-photo img {
+    width: 100%;
+    height: auto;
+    max-height: 750px;
+    object-fit: contain;
     display: block;
+    margin: auto;
+    background: #09090d;
     border-radius: 10px;
 }
 
-/* LIÊN KẾT */
-
-.links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 18px;
-}
-
-.links a {
-    padding: 13px 25px;
-    border: 1px solid var(--border);
-    border-radius: 30px;
-    background: var(--surface);
-    transition: .3s;
-}
-
-.links a:hover {
-    background: var(--red);
-    border-color: var(--red-light);
-    transform: translateY(-3px);
-}
-
-/* CHÂN TRANG */
-
-footer {
-    padding: 30px 15px;
+.club-main-photo figcaption {
+    padding: 22px 12px 12px;
     text-align: center;
-    background: #07070a;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 13px;
 }
 
-footer span {
-    color: var(--red-light);
+.club-main-photo figcaption span {
+    color: #d83d5e;
+    font-size: 12px;
+    letter-spacing: 3px;
     font-weight: bold;
 }
 
-/* HIỆU ỨNG */
-
-section {
-    animation: fadeUp .7s ease both;
+.club-main-photo figcaption p {
+    color: #aaa2a8;
+    margin-top: 7px;
+    font-size: 13px;
 }
 
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.club-activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
-/* ĐIỆN THOẠI */
+.club-activity {
+    padding: 28px 24px;
+    background: #15131a;
+    border: 1px solid rgba(190, 48, 78, .2);
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.club-activity:hover {
+    transform: translateY(-6px);
+    border-color: #d83d5e;
+}
+
+.activity-index {
+    color: #d83d5e;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.club-activity h4 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.club-activity p {
+    color: #aaa2a8;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.club-value-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.club-value {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 22px;
+    background: #15131a;
+    border: 1px solid rgba(190, 48, 78, .2);
+    border-radius: 10px;
+}
+
+.club-value > span {
+    color: #d83d5e;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.club-value h4 {
+    margin-bottom: 5px;
+}
+
+.club-value p {
+    color: #aaa2a8;
+    font-size: 14px;
+}
+
+.club-ending {
+    max-width: 900px;
+    margin: auto;
+    padding: 65px 25px;
+    text-align: center;
+    border-top: 1px solid rgba(216, 61, 94, .3);
+    border-bottom: 1px solid rgba(216, 61, 94, .3);
+}
+
+.club-ending span {
+    color: #d83d5e;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.club-ending h3 {
+    font-size: clamp(23px, 4vw, 36px);
+    margin: 20px 0;
+    letter-spacing: 1px;
+}
+
+.club-ending p {
+    color: #aaa2a8;
+    max-width: 650px;
+    margin: auto;
+}
 
 @media (max-width: 750px) {
-    header {
-        flex-direction: column;
-        padding: 15px;
+    .club-section {
+        padding: 70px 6%;
     }
 
-    nav {
-        gap: 12px 17px;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
-
-    .hero {
-        min-height: 500px;
-    }
-
-    section {
-        padding: 65px 6%;
-    }
-
-    .about {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .avatar {
-        width: 180px;
-        height: 210px;
-    }
-
-    .club-highlight {
+    .club-about {
         grid-template-columns: 1fr;
-        padding: 20px;
+        gap: 25px;
+        margin-bottom: 70px;
     }
 
-    .club-highlight img {
-        max-height: 350px;
+    .club-activity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .club-value-list {
+        grid-template-columns: 1fr;
+    }
+
+    .club-gallery,
+    .club-activities,
+    .club-values {
+        margin-bottom: 70px;
+    }
+
+    .club-main-photo {
+        padding: 8px;
     }
 }
-
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        scroll-behavior: auto !important;
-        animation: none !important;
-        transition: none !important;
-    }
-}
-</style>
-</head>
-
-<body>
-
-<header>
-    <div class="logo">GIA MINH.</div>
-
-    <nav>
-        <a href="#home">Trang chủ</a>
-        <a href="#about">Giới thiệu</a>
-        <a href="#hobbies">Sở thích</a>
-        <a href="#club">Câu lạc bộ</a>
-        <a href="#subjects">Môn học</a>
-        <a href="#video">Video</a>
-        <a href="#links">Liên kết</a>
-    </nav>
-</header>
-
-<!-- TRANG CHỦ -->
-
-<div class="hero" id="home">
-    <div class="small-title">WELCOME TO MY WEBSITE</div>
-    <h1>TRẦN GIA MINH</h1>
-    <p>Chào mừng bạn đến với không gian cá nhân của mình.</p>
-    <p>Học hỏi · Trải nghiệm · Khám phá · Phát triển</p>
-
-    <a class="primary-btn" href="#about">KHÁM PHÁ NGAY</a>
-</div>
-
-<!-- GIỚI THIỆU -->
-
-<section id="about">
-    <h2 class="section-title">Giới thiệu bản thân</h2>
-    <p class="section-subtitle">Một vài điều về mình</p>
-    <div class="red-line"></div>
-
-    <div class="about">
-        <img class="avatar"
-             src="images/anh-dai-dien.jpg.jpeg"
-             alt="Ảnh đại diện Trần Gia Minh">
-
-        <div class="about-content">
-            <h3>Trần Gia Minh</h3>
-
-            <p><strong>Ngày sinh:</strong> 12/08/2009</p>
-            <p><strong>Sở thích:</strong> Cầu lông, đá bóng</p>
-            <p><strong>Môn học yêu thích:</strong> Toán, Vật lý, Tiếng Anh</p>
-
-            <p>
-                Mình là người yêu thích khám phá những điều mới mẻ,
-                đặc biệt quan tâm đến thể thao và việc học tập.
-                Mình luôn cố gắng tích lũy kiến thức, rèn luyện
-                kỹ năng và hoàn thiện bản thân qua từng trải nghiệm.
-            </p>
-        </div>
-    </div>
-</section>
-
-<!-- SỞ THÍCH -->
-
-<section id="hobbies">
-    <h2 class="section-title">Sở thích của mình</h2>
-    <p class="section-subtitle">Những hoạt động tạo nên niềm vui mỗi ngày</p>
-    <div class="red-line"></div>
-
-    <div class="cards">
-        <div class="card">
-            <img src="images/cau-long.jpg.jpeg" alt="Cầu lông">
-            <div class="card-content">
-                <h3>Cầu lông</h3>
-                <p>
-                    Đây là một trong những môn thể thao mình yêu thích.
-                    Cầu lông giúp mình rèn luyện sự tập trung,
-                    phản xạ, tính kiên trì và tinh thần đồng đội.
-                </p>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="images/da-bong.jpg.jpeg" alt="Đá bóng">
-            <div class="card-content">
-                <h3>Đá bóng</h3>
-                <p>
-                    Bóng đá mang đến cho mình những trải nghiệm thú vị
-                    về sự phối hợp, tinh thần tập thể và quyết tâm
-                    cùng mọi người hướng đến mục tiêu chung.
-                </p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- CÂU LẠC BỘ CẦU LÔNG -->
-
-<section id="club" class="club-section">
-    <h2 class="section-title">CLB Cầu Lông Hòn Gai</h2>
-    <p class="section-subtitle">
-        Kết nối đam mê – Lan tỏa tinh thần thể thao
-    </p>
-    <div class="red-line"></div>
-
-    <div class="club-intro">
-        <p>
-            Cầu lông không chỉ là một môn thể thao mà còn là cầu nối
-            giúp mọi người gặp gỡ, giao lưu và cùng chia sẻ niềm đam mê.
-        </p>
-        <p>
-            CLB Cầu Lông Hòn Gai là nơi những người yêu thích cầu lông
-            có thể cùng nhau tập luyện, học hỏi kinh nghiệm và tạo nên
-            những kỷ niệm đáng nhớ.
-        </p>
-    </div>
-
-    <div class="club-highlight">
-        <img
-            src="images/clb-hon-gai-poster.jpg.jpeg"
-            alt="Ảnh tập thể CLB Cầu Lông Hòn Gai"
-            loading="lazy">
-
-        <div class="club-text">
-            <h3>Our Team – Our Passion</h3>
-
-            <p>
-                Mỗi thành viên đều góp phần tạo nên màu sắc riêng
-                của câu lạc bộ. Không chỉ cùng nhau trên sân đấu,
-                mọi người còn chia sẻ kinh nghiệm, hỗ trợ và
-                khích lệ nhau tiến bộ.
-            </p>
-
-            <p>
-                Những buổi tập luyện và những khoảnh khắc bên nhau
-                chính là điều làm nên giá trị của một tập thể.
-            </p>
-
-            <div class="club-values">
-                <div class="value-item">01 · Đam mê và nhiệt huyết</div>
-                <div class="value-item">02 · Đoàn kết và đồng đội</div>
-                <div class="value-item">03 · Học hỏi và phát triển</div>
-                <div class="value-item">04 · Giao lưu và kết nối</div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- MÔN HỌC -->
-
-<section id="subjects">
-    <h2 class="section-title">Môn học yêu thích</h2>
-    <p class="section-subtitle">Kiến thức là hành trang cho tương lai</p>
-    <div class="red-line"></div>
-
-    <div class="cards">
-        <div class="card card-content">
-            <h3>Toán học</h3>
-            <p>
-                Giúp phát triển tư duy logic, khả năng phân tích
-                và giải quyết vấn đề một cách có hệ thống.
-            </p>
-        </div>
-
-        <div class="card card-content">
-            <h3>Vật lý</h3>
-            <p>
-                Giúp mình hiểu thêm về các quy luật tự nhiên
-                và cách thế giới vận hành.
-            </p>
-        </div>
-
-        <div class="card card-content">
-            <h3>Tiếng Anh</h3>
-            <p>
-                Là công cụ quan trọng để tiếp cận tri thức,
-                giao tiếp và kết nối với thế giới.
-            </p>
-        </div>
-    </div>
-</section>
-
-<!-- VIDEO -->
-
-<section id="video">
-    <h2 class="section-title">Video của mình</h2>
-    <p class="section-subtitle">Một góc nhìn qua những thước phim</p>
-    <div class="red-line"></div>
-
-    <div class="video-box">
-        <video controls playsinline preload="metadata">
-            <source src="video.mp4" type="video/mp4">
-            Trình duyệt không hỗ trợ video.
-        </video>
-    </div>
-</section>
-
-<!-- LIÊN KẾT -->
-
-<section id="links">
-    <h2 class="section-title">Liên kết yêu thích</h2>
-    <p class="section-subtitle">
-        Một số trang web mình quan tâm
-    </p>
-    <div class="red-line"></div>
-
-    <div class="links">
-        <a href="https://bwfbadminton.com/"
-           target="_blank" rel="noopener noreferrer">
-            BWF Official
-        </a>
-
-        <a href="https://www.facebook.com/bwfbadminton"
-           target="_blank" rel="noopener noreferrer">
-            Facebook BWF
-        </a>
-
-        <a href="https://www.yonex.com/"
-           target="_blank" rel="noopener noreferrer">
-            YONEX
-        </a>
-    </div>
-</section>
-
-<!-- CHÂN TRANG -->
-
-<footer>
-    <p>© 2026 <span>Trần Gia Minh</span></p>
-    <p>PERSONAL WEBSITE · HỌC HỎI · TRẢI NGHIỆM · PHÁT TRIỂN</p>
-</footer>
-
-</body>
-</html>
